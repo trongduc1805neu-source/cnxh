@@ -73,14 +73,14 @@ export default function App() {
           <div className="flex flex-col gap-2 mb-4 shrink-0">
             <button 
               onClick={() => setIsExamModalOpen(true)}
-              className="w-full flex items-center justify-center gap-2 bg-primary/10 text-primary py-3 px-4 rounded-xl font-semibold hover:bg-primary/20 transition-colors"
+              className="w-full flex items-center justify-center gap-2 bg-primary text-white py-2.5 px-4 rounded-md font-medium hover:bg-primary-pressed transition-colors"
             >
               <Dices className="w-5 h-5" />
               Tạo đề thi ngẫu nhiên
             </button>
             <button 
               onClick={handleReviewWrongQuestions}
-              className="w-full flex items-center justify-center gap-2 bg-rose-50 text-rose-500 py-3 px-4 rounded-xl font-semibold hover:bg-rose-100 transition-colors"
+              className="w-full flex items-center justify-center gap-2 border border-hairline-strong text-ink py-2.5 px-4 rounded-md font-medium hover:bg-surface-soft transition-colors"
             >
               <Target className="w-5 h-5" />
               Ôn lại câu sai
@@ -117,16 +117,16 @@ export default function App() {
                   <div className="flex flex-col gap-3 mb-4">
                     <button 
                       onClick={() => setIsExamModalOpen(true)}
-                      className="w-full h-[54px] flex items-center justify-center gap-2 bg-primary/10 text-primary rounded-[14px] font-semibold text-[17px] active:scale-[0.98] transition-transform"
+                      className="w-full h-11 flex items-center justify-center gap-2 bg-primary text-white rounded-md font-medium text-[16px] active:scale-[0.98] transition-transform"
                     >
-                      <Dices className="w-[22px] h-[22px]" />
+                      <Dices className="w-[18px] h-[18px]" />
                       Tạo cấu trúc đề thi
                     </button>
                     <button 
                       onClick={handleReviewWrongQuestions}
-                      className="w-full h-[54px] flex items-center justify-center gap-2 bg-rose-50 text-rose-500 rounded-[14px] font-semibold text-[17px] active:scale-[0.98] transition-transform"
+                      className="w-full h-11 flex items-center justify-center gap-2 border border-hairline-strong text-ink rounded-md font-medium text-[16px] active:scale-[0.98] transition-transform"
                     >
-                      <Target className="w-[22px] h-[22px]" />
+                      <Target className="w-[18px] h-[18px]" />
                       Ôn lại câu sai
                     </button>
                   </div>

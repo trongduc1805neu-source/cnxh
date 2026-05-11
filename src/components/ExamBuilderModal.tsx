@@ -75,7 +75,7 @@ export default function ExamBuilderModal({ chapters, onStartExam, onClose }: Pro
         className="absolute inset-0 bg-ink/40 backdrop-blur-sm" 
         onClick={onClose}
       />
-      <div className="relative w-full max-w-[430px] bg-surface sm:rounded-[24px] rounded-t-[24px] shadow-[0_16px_48px_-8px_rgba(0,0,0,0.2)] flex flex-col max-h-[90vh] overflow-hidden animate-in slide-in-from-bottom-full sm:slide-in-from-bottom-10 duration-400 ease-out">
+      <div className="relative w-full max-w-[430px] bg-surface sm:rounded-xl rounded-t-xl shadow-md flex flex-col max-h-[90vh] overflow-hidden animate-in slide-in-from-bottom-full sm:slide-in-from-bottom-10 duration-400 ease-out">
         
         {/* iOS Drag Indicator */}
         <div className="w-full flex justify-center pt-3 pb-2 sm:hidden">
@@ -101,7 +101,7 @@ export default function ExamBuilderModal({ chapters, onStartExam, onClose }: Pro
 
         {/* Content */}
         <div className="flex-1 overflow-y-auto px-5 py-4">
-          <div className="bg-canvas rounded-[16px] overflow-hidden shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+          <div className="bg-canvas rounded-lg overflow-hidden border border-hairline shadow-sm">
             {chapters.map((chapter, index) => {
               const count = structure[chapter.chapter] || 0;
               const maxAvailable = chapter.questions?.length || 0;
@@ -120,21 +120,21 @@ export default function ExamBuilderModal({ chapters, onStartExam, onClose }: Pro
                   </div>
                   
                   {/* iOS Style Stepper */}
-                  <div className="flex items-center gap-3 bg-surface-soft/50 p-1 rounded-[10px]">
+                  <div className="flex items-center gap-3 bg-surface-soft/50 p-1 rounded-md">
                     <button 
                       onClick={() => updateCount(chapter.chapter, -1)}
                       disabled={count <= 0}
-                      className="w-8 h-8 rounded-[8px] flex items-center justify-center text-primary disabled:opacity-30 disabled:text-slate active:bg-hairline transition-colors"
+                      className="w-8 h-8 rounded-sm flex items-center justify-center text-ink disabled:opacity-30 disabled:text-slate active:bg-hairline transition-colors"
                     >
                       <span className="text-[24px] font-light leading-none -mt-1">-</span>
                     </button>
-                    <span className="w-5 text-center text-[17px] font-semibold tabular-nums">
+                    <span className="w-5 text-center text-[17px] font-semibold tabular-nums text-slate">
                       {count}
                     </span>
                     <button 
                       onClick={() => updateCount(chapter.chapter, 1)}
                       disabled={count >= maxAvailable}
-                      className="w-8 h-8 rounded-[8px] flex items-center justify-center text-primary disabled:opacity-30 disabled:text-slate active:bg-hairline transition-colors"
+                      className="w-8 h-8 rounded-sm flex items-center justify-center text-ink disabled:opacity-30 disabled:text-slate active:bg-hairline transition-colors"
                     >
                       <span className="text-[22px] font-light leading-none -mt-0.5">+</span>
                     </button>
@@ -158,7 +158,7 @@ export default function ExamBuilderModal({ chapters, onStartExam, onClose }: Pro
           <button
             onClick={handleStart}
             disabled={totalSelected === 0}
-            className="w-full h-[54px] rounded-[14px] bg-primary text-white font-semibold text-[17px] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform disabled:opacity-50 disabled:active:scale-100"
+            className="w-full h-11 rounded-md bg-primary text-white font-medium text-[16px] flex items-center justify-center gap-2 active:scale-[0.98] transition-transform disabled:opacity-50 disabled:active:scale-100"
           >
             <Play className="w-5 h-5 fill-current" />
             Bắt Đầu Thi

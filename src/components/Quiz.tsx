@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Chapter, Question } from '../types';
-import { ArrowLeft, CheckCircle2, XCircle, RotateCcw, Presentation } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, XCircle, RotateCcw, Presentation, HelpCircle } from 'lucide-react';
 import PdfViewerModal from './PdfViewerModal';
 
 interface Props {
@@ -46,6 +46,27 @@ export default function Quiz({ chapter, onBack }: Props) {
   // PDF Viewer Modal
   const [isPdfModalOpen, setIsPdfModalOpen] = useState(false);
   const [currentPdfUrl, setCurrentPdfUrl] = useState('');
+  
+  const [showOtherWays, setShowOtherWays] = useState(false);
+
+  // Parse questions
+  const parseQuestionText = (text: string) => {
+    if (!text) return { mainQuestion: "", otherWays: null };
+    const splitStr = /(?=Cách hỏi\s*\d*:|cách hỏi\s*\d*:)/i;
+    const parts = text.split(splitStr);
+    if (parts.length > 1) {
+      const mainQuestion = parts[0].trim();
+      const otherWays = parts.slice(1).map(p => p.trim());
+      return { mainQuestion, otherWays };
+    }
+    return { mainQuestion: text, otherWays: null };
+  };
+
+  const { mainQuestion, otherWays } = parseQuestionText(currentQuestion?.content || "");
+
+  useEffect(() => {
+    setShowOtherWays(false);
+  }, [currentQuestion]);
 
   // Counters for progress
   const [masteredCount, setMasteredCount] = useState(0);
@@ -126,7 +147,7 @@ export default function Quiz({ chapter, onBack }: Props) {
         <button onClick={onBack} className="mb-6 inline-flex items-center text-primary active:opacity-50 font-medium md:hidden text-[17px]">
           <ArrowLeft className="w-5 h-5 mr-1" /> Trở lại
         </button>
-        <div className="bg-canvas rounded-xl border border-hairline p-10 text-center shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+        <div className="bg-canvas rounded-lg border border-hairline p-10 text-center shadow-sm">
           <p className="text-slate font-normal text-[17px]">Chương này chưa có câu hỏi nào.</p>
         </div>
       </div>
@@ -137,7 +158,7 @@ export default function Quiz({ chapter, onBack }: Props) {
   if (!currentQuestion && queue.length === 0) {
     return (
       <div className="max-w-2xl mx-auto mt-8 w-full px-5">
-        <div className="bg-canvas rounded-2xl border border-hairline p-10 text-center shadow-[0_4px_24px_rgba(0,0,0,0.04)] animate-in fade-in zoom-in duration-500">
+        <div className="bg-canvas rounded-lg border border-hairline p-10 text-center shadow-sm animate-in fade-in zoom-in duration-500">
           <div className="w-16 h-16 bg-semantic-success/10 text-semantic-success rounded-full flex items-center justify-center mx-auto mb-5">
             <CheckCircle2 className="w-8 h-8" />
           </div>
@@ -146,7 +167,7 @@ export default function Quiz({ chapter, onBack }: Props) {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 space-x-0">
             <button 
               onClick={onBack}
-              className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 text-[17px] font-semibold rounded-xl text-white bg-primary active:bg-primary-pressed transition"
+              className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 text-[15px] font-semibold rounded-md text-white bg-primary active:bg-primary-pressed transition margin-10"
             >
               Chọn chương khác
             </button>
@@ -160,7 +181,7 @@ export default function Quiz({ chapter, onBack }: Props) {
                 setSelectedOption(null);
                 setIsCorrect(null);
               }}
-              className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 text-[17px] font-semibold rounded-xl text-primary bg-primary/10 active:bg-primary/20 transition"
+              className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 text-[15px] font-semibold rounded-md border border-hairline text-ink bg-transparent hover:bg-surface-soft active:bg-surface-soft transition"
             >
               <RotateCcw className="w-5 h-5 mr-2" />
               Làm lại từ đầu
@@ -186,14 +207,36 @@ export default function Quiz({ chapter, onBack }: Props) {
             </span>
           </div>
 
-          <div className="bg-canvas rounded-2xl p-5 sm:p-8 shadow-[0_2px_12px_rgba(0,0,0,0.04)] mb-24 md:mb-10">
+          <div className="bg-canvas rounded-lg p-5 sm:p-8 border border-hairline shadow-sm mb-24 md:mb-10">
             {/* Question Text */}
-            <h1 className="text-[22px] sm:text-[24px] font-semibold leading-[28px] sm:leading-[32px] mb-8 text-ink tracking-[0.35px]">
-              <span className="inline-block text-primary font-bold mr-2 tabular-nums">
-                {currentQuestion.id}.
-              </span>
-              {currentQuestion.content}
-            </h1>
+            <div className="mb-8">
+              <h1 className="text-[22px] sm:text-[24px] font-semibold leading-[28px] sm:leading-[32px] text-ink tracking-[0.35px]">
+                <span className="inline-block text-primary font-semibold mr-2 tabular-nums">
+                  Câu {currentQuestion.id}.
+                </span>
+                {mainQuestion}
+                {otherWays && (
+                  <button 
+                    onClick={() => setShowOtherWays(!showOtherWays)}
+                    className="inline-flex items-center justify-center p-1.5 ml-2 text-primary/70 hover:text-primary transition-colors align-middle rounded-full hover:bg-primary/10 active:bg-primary/20 cursor-pointer"
+                    title="Xem các cách hỏi khác"
+                  >
+                    <HelpCircle className="w-[22px] h-[22px] sm:w-[26px] sm:h-[26px]" />
+                  </button>
+                )}
+              </h1>
+              
+              {showOtherWays && otherWays && (
+                <div className="mt-4 bg-primary/5 border border-primary/20 rounded-lg p-4 text-left text-[15px] sm:text-[16px] text-ink animate-in fade-in slide-in-from-top-2">
+                  <p className="font-semibold text-primary mb-2 text-[14px] uppercase tracking-wide">Các cách hỏi khác</p>
+                  <ul className="space-y-3">
+                    {otherWays.map((way, idx) => (
+                      <li key={idx} className="leading-relaxed font-medium">{way}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
 
             {/* Answer Options */}
             <div className="space-y-3">
@@ -204,7 +247,7 @@ export default function Quiz({ chapter, onBack }: Props) {
                 const correctKey = currentQuestion.correct_answer?.trim().toUpperCase();
                 const isCorrectAnswerOption = key.toUpperCase() === correctKey;
                 
-                let buttonClass = "w-full text-left px-5 py-[14px] rounded-xl border transition-all flex items-center gap-3 group bg-canvas active:scale-[0.98] ";
+                let buttonClass = "w-full text-left px-5 py-[14px] rounded-lg border transition-all flex items-center gap-3 group bg-canvas active:scale-[0.98] ";
                 let circleClass = "w-[30px] h-[30px] rounded-full flex items-center justify-center text-[15px] font-semibold flex-shrink-0 transition-colors ";
                 let textClass = "text-[17px] leading-[22px] tracking-[-0.41px] flex-1 ";
                 
@@ -268,7 +311,7 @@ export default function Quiz({ chapter, onBack }: Props) {
                     setCurrentPdfUrl(`/slide/c${currentQuestion.chapterId}.pdf`);
                     setIsPdfModalOpen(true);
                   }}
-                  className="inline-flex w-full sm:w-auto items-center justify-center gap-2 px-5 py-3 bg-primary/10 text-primary hover:bg-primary/20 rounded-xl font-semibold text-[15px] active:scale-[0.98] transition-all"
+                  className="inline-flex w-full sm:w-auto items-center justify-center gap-2 px-5 py-3 border border-hairline-strong text-ink hover:bg-surface-soft rounded-md font-medium text-[15px] active:scale-[0.98] transition-all"
                 >
                   <Presentation className="w-5 h-5" />
                   Xem Giáo Trình (Chương {currentQuestion.chapterId})
@@ -286,7 +329,7 @@ export default function Quiz({ chapter, onBack }: Props) {
 
           {/* Feedback Bar */}
           {selectedOption && (
-            <div className="fixed bottom-[calc(env(safe-area-inset-bottom,16px)+16px)] left-4 right-4 md:static md:bottom-auto md:left-auto md:right-auto bg-canvas/80 backdrop-blur-xl saturate-150 rounded-[18px] p-4 flex items-center justify-between shadow-[0_8px_32px_rgba(0,0,0,0.12)] border border-hairline/50 animate-in slide-in-from-bottom-8 duration-300 z-50 md:mt-2">
+            <div className="fixed bottom-[calc(env(safe-area-inset-bottom,16px)+16px)] left-4 right-4 md:static md:bottom-auto md:left-auto md:right-auto bg-canvas rounded-lg p-4 flex items-center justify-between shadow-sm border border-hairline animate-in slide-in-from-bottom-8 duration-300 z-50 md:mt-2">
               <div className="flex flex-col ml-1">
                 {isCorrect ? (
                   <>
