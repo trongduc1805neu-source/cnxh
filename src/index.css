@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #FFFFFF;
+  --color-surface: #F2F2F7;
+  --color-surface-soft: #E5E5EA;
+  --color-hairline: #C6C6C8;
+  --color-hairline-strong: #AEAEB2;
+  
+  --color-ink: #000000;
+  --color-ink-deep: #000000;
+  --color-charcoal: #1C1C1E;
+  --color-slate: #8E8E93;
+  --color-steel: #AEAEC0;
+  
+  --color-primary: #007AFF;
+  --color-primary-pressed: #0062CC;
+  --color-brand-navy: #000000;
+  
+  --color-tint-peach: #FFE5E5;
+  --color-tint-rose: #FFD4D4;
+  --color-tint-mint: #E4F8EA;
+  --color-tint-lavender: #EBE5FF;
+  --color-tint-sky: #E1F0FF;
+  --color-tint-yellow: #FFF2C2;
+  --color-tint-yellow-bold: #FFE620;
+  --color-tint-cream: #F8F5EE;
+
+  --color-semantic-success: #34C759;
+  --color-semantic-error: #FF3B30;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  
+  --radius-full: 9999px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+}
+
+body {
+  @apply bg-surface text-ink font-sans antialiased;
+}
