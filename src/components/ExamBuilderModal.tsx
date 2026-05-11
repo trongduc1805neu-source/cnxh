@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Chapter, Question } from '../types';
-import { X, Play, Settings2, Shuffle } from 'lucide-react';
+import { X, Play, Settings2, Dices } from 'lucide-react';
 
 interface Props {
   chapters: Chapter[];
@@ -86,7 +86,7 @@ export default function ExamBuilderModal({ chapters, onStartExam, onClose }: Pro
         <div className="flex items-center justify-between px-5 pb-4 pt-2 sm:pt-6 border-b border-hairline shrink-0">
           <div>
             <h2 className="text-[22px] font-bold text-ink tracking-tight flex items-center gap-2">
-              <Shuffle className="w-6 h-6 text-primary" />
+              <Dices className="w-6 h-6 text-primary" />
               Tạo Đề Ngẫu Nhiên
             </h2>
             <p className="text-slate text-[14px] mt-0.5">Tùy chỉnh số lượng câu hỏi mỗi chương</p>

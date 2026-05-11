@@ -9,7 +9,7 @@ import Quiz from './components/Quiz';
 import ExamBuilderModal from './components/ExamBuilderModal';
 import { Chapter } from './types';
 import questionsData from './data/questions.json';
-import { BrainCircuit, Info, Shuffle, Dices, Target } from 'lucide-react';
+import { Info, Dices, Target } from 'lucide-react';
 
 export default function App() {
   const [chapters, setChapters] = useState<Chapter[]>([]);
@@ -109,10 +109,11 @@ export default function App() {
             <>
               {/* Mobile Chapter List View */}
               <div className="flex-1 flex flex-col w-full h-full pt-6 overflow-hidden md:hidden bg-surface relative">
-                <div className="px-5 mb-4 shrink-0">
-                  <h2 className="text-[34px] font-bold tracking-tight text-ink leading-tight">10 điểm CNXH</h2>
-                </div>
                 <div className="w-full flex-1 overflow-y-auto pb-[calc(env(safe-area-inset-bottom,20px)+20px)] px-5">
+                  <div className="mb-6 flex justify-center w-full">
+                    <img src="/VietQr-.png?v=1" alt="Donate QR" className="w-full max-w-[280px] h-auto object-contain mix-blend-multiply" />
+                  </div>
+                  
                   <div className="flex flex-col gap-3 mb-4">
                     <button 
                       onClick={() => setIsExamModalOpen(true)}
@@ -140,7 +141,9 @@ export default function App() {
               
               {/* Desktop Empty State */}
               <div className="hidden md:flex flex-1 flex-col items-center justify-center text-slate">
-                <p className="text-[17px] text-steel">Chọn một chương ở cột trái hoặc tạo đề ngẫu nhiên.</p>
+                <div className="flex items-center justify-center p-6 w-full max-w-md">
+                  <img src="/VietQr-.png?v=1" alt="Donate QR" className="w-full max-w-[360px] h-auto object-contain mix-blend-multiply" />
+                </div>
               </div>
             </>
           )}

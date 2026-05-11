@@ -17,7 +17,7 @@ export default function ChapterList({ chapters, onSelectChapter, selectedChapter
           className={`relative pl-4 pr-4 py-[14px] cursor-pointer flex items-center justify-between transition-colors active:bg-surface-soft ${selectedChapter?.chapter === chapter.chapter ? 'bg-primary/5' : 'bg-transparent hover:bg-surface-soft/50'}`}
         >
           <span className={`text-[15px] uppercase leading-[20px] ${selectedChapter?.chapter === chapter.chapter ? 'font-semibold text-primary' : 'font-medium text-ink'} line-clamp-2 pr-2`}>
-            {chapter.chapter_title}
+            {chapter.chapter_title?.replace(/^CHƯƠNG\s*\d+[\s:\-.]*/i, '')}
           </span>
           <div className="flex items-center gap-2 flex-shrink-0">
             <span className={`font-normal text-[17px] tracking-[-0.41px] ${selectedChapter?.chapter === chapter.chapter ? 'text-primary' : 'text-slate'}`}>

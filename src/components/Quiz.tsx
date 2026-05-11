@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Chapter, Question } from '../types';
-import { ArrowLeft, CheckCircle2, XCircle, RotateCcw } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, XCircle, RotateCcw, Presentation } from 'lucide-react';
+import PdfViewerModal from './PdfViewerModal';
 
 interface Props {
   chapter: Chapter;
@@ -42,6 +43,10 @@ export default function Quiz({ chapter, onBack }: Props) {
   // Whether the selected option is correct
   const [isCorrect, setIsCorrect] = useState<boolean | null>(null);
   
+  // PDF Viewer Modal
+  const [isPdfModalOpen, setIsPdfModalOpen] = useState(false);
+  const [currentPdfUrl, setCurrentPdfUrl] = useState('');
+
   // Counters for progress
   const [masteredCount, setMasteredCount] = useState(0);
   const totalQuestions = chapter.questions?.length || 0;
@@ -254,7 +259,30 @@ export default function Quiz({ chapter, onBack }: Props) {
                 );
               })}
             </div>
+
+            {currentQuestion.chapterId && currentQuestion.chapterId > 0 && currentQuestion.chapterId < 100 && (
+              <div className="mt-6 pt-4 border-t border-hairline flex flex-col items-center">
+                <p className="text-sm text-slate mb-3">Câu này khó? Ôn lại kiến thức chương {currentQuestion.chapterId}</p>
+                <button
+                  onClick={() => {
+                    setCurrentPdfUrl(`/slide/c${currentQuestion.chapterId}.pdf`);
+                    setIsPdfModalOpen(true);
+                  }}
+                  className="inline-flex w-full sm:w-auto items-center justify-center gap-2 px-5 py-3 bg-primary/10 text-primary hover:bg-primary/20 rounded-xl font-semibold text-[15px] active:scale-[0.98] transition-all"
+                >
+                  <Presentation className="w-5 h-5" />
+                  Xem Giáo Trình (Chương {currentQuestion.chapterId})
+                </button>
+              </div>
+            )}
           </div>
+
+          <PdfViewerModal
+            isOpen={isPdfModalOpen}
+            onClose={() => setIsPdfModalOpen(false)}
+            fileUrl={currentPdfUrl}
+            title={`Giáo Trình Chương ${currentQuestion.chapterId}`}
+          />
 
           {/* Feedback Bar */}
           {selectedOption && (

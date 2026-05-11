@@ -1,7 +1,7 @@
 [
   {
     "chapter": 1,
-    "chapter_title": "Chương 1: NHẬP MÔN CHỦ NGHĨA XÃ HỘI KHOA HỌC (120 câu)",
+    "chapter_title": "NHẬP MÔN CHỦ NGHĨA XÃ HỘI KHOA HỌC ",
     "questions": [
       {
         "id": 1,
@@ -51,8 +51,8 @@
         "id": 5,
         "content": "“Chủ nghĩa xã hội khoa học tức là chủ nghĩa Mác” là nhận định của ai?",
         "options": {
-          "A": "I.Lênin",
-          "B": "Mác",
+          "A": "V.I.Lênin",
+          "B": "C.Mác",
           "C": "Ph.Ăngghen",
           "D": "Hồ Chí Minh"
         },
@@ -64,7 +64,7 @@
         "options": {
           "A": "Các Mác",
           "B": "Ph. Ăngghen",
-          "C": "I. Lênin",
+          "C": "V.I. Lênin",
           "D": "Hồ Chí Minh"
         },
         "correct_answer": "C"
@@ -404,7 +404,7 @@
         "content": "Các nhà triết học tiêu biểu của Triết học cổ điển Đức?",
         "options": {
           "A": "Ph.Hêghen, L. Phoiơbắc",
-          "B": "Petty, A.Smith, D.Ricardo",
+          "B": "W.Petty, A.Smith, D.Ricardo",
           "C": "Xanh Ximông, S.Phuriê, R.O-en",
           "D": "Các Mác, Ph. Ăngghen"
         },
@@ -415,7 +415,7 @@
         "content": "Các nhà triết học tiêu biểu của Kinh tế chính trị cổ điển Anh?",
         "options": {
           "A": "Ph.Hêghen, L. Phoiơbắc",
-          "B": "Smith, D.Ricardo",
+          "B": "A.Smith, D.Ricardo",
           "C": "Xanh Ximông, S.Phuriê, R.O-en",
           "D": "Các Mác, Ph. Ăngghen"
         },
@@ -426,7 +426,7 @@
         "content": "Các nhà triết học tiêu biểu của Chủ nghĩa xã hội không tưởng - phê phán Pháp?",
         "options": {
           "A": "Ph.Hêghen, L. Phoiơbắc",
-          "B": "Petty, A.Smith, D.Ricardo",
+          "B": "W.Petty, A.Smith, D.Ricardo",
           "C": "Xanh Ximông, S.Phuriê, R.O-en",
           "D": "Các Mác, Ph. Ăngghen"
         },
@@ -533,7 +533,7 @@
       },
       {
         "id": 49,
-        "content": "Hoàn cảnh khách quan dẫn đến sự ra đời của chủ nghĩa xã hội khoa học?\nCách hỏi 2: Điều kiện cần để chủ nghĩa xã hội khoa học ra đời?",
+        "content": "Hoàn cảnh khách quan dẫn đến sự ra đời của chủ nghĩa xã hội khoa học? Cách hỏi 2: Điều kiện cần để chủ nghĩa xã hội khoa học ra đời?",
         "options": {
           "A": "Điều kiện kinh tế- xã hội",
           "B": "Tiền đề lý luận",
@@ -544,7 +544,7 @@
       },
       {
         "id": 50,
-        "content": "Điều kiện đủ để chủ nghĩa xã hội khoa học ra đời?\nCách hỏi 2: Điều kiện chủ quan dẫn đến sự ra đời của chủ nghĩa xã hội khoa học?",
+        "content": "Điều kiện đủ để chủ nghĩa xã hội khoa học ra đời? Cách hỏi 2: Điều kiện chủ quan dẫn đến sự ra đời của chủ nghĩa xã hội khoa học?",
         "options": {
           "A": "Điều kiện kinh tế - xã hội đầu thế kỷ XIX",
           "B": "Tiền đề khoa học tự nhiên",
@@ -711,7 +711,7 @@
         "id": 65,
         "content": "Thành tựu vĩ đại nhất trong tư tưởng khoa học do Các Mác và Ph. Ăngghen sáng lập?",
         "options": {
-          "A": "Chu ̉ nghĩa duy vật biện chứng",
+          "A": "Chủ nghĩa duy vật biện chứng",
           "B": "Học thuyết giá trị thặng dư",
           "C": "Phép biện chứng duy vật",
           "D": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân"
@@ -744,7 +744,7 @@
         "id": 68,
         "content": "Phát kiến vĩ đại thứ nhất của Các Mác và Ph. Ăngghen?",
         "options": {
-          "A": "Chu ̉ nghĩa duy vật lịch sử",
+          "A": "Chủ nghĩa duy vật lịch sử",
           "B": "Học thuyết giá trị thặng dư",
           "C": "Phép biện chứng duy vật",
           "D": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân"
@@ -764,7 +764,7 @@
       },
       {
         "id": 70,
-        "content": "Phát kiến vĩ đại của C. Mác và Ph. Ăngghen trong Triết học Mác - Lênin?",
+        "content": "Phát kiến vĩ đại của C. Mác và Ph. Ăngghen trong Triết học Mác - Lênin? Cách hỏi 2: Phát kiến vĩ đại nào của Các Mác va Ph. Ăngghen là sự khẳng định về mặt triết học sự sụp đổ của chủ nghĩa tư bản và sự thắng lợi của chủ nghĩa xã hội đều tất yếu như nhau? Cách hỏi 3: Học thuyết nào của Các Mác và Ph. Ăngghen có nội dung cơ bản là lí luận về hình thái kinh tế - xã hội, là cơ sở về mặt triết học để nghiên cứu xã hội tư bản chủ nghĩa, khẳng định sự sụp đổ của chủ nghĩa tư bản và thắng lợi của chủ nghĩa xã hội, chủ nghĩa cộng sản là tất yếu như nhau?",
         "options": {
           "A": "Học thuyết duy vật biện chứng",
           "B": "Chủ nghĩa duy vật lịch sử",
@@ -786,7 +786,7 @@
       },
       {
         "id": 72,
-        "content": "Phát kiến vĩ đại thứ hai của Các Mác và Ph. Ăngghen?",
+        "content": "Phát kiến vĩ đại thứ hai của Các Mác và Ph. Ăngghen? Cách hỏi 2: Giá trị to lớn nhất của bộ “Tư bản” do Các Mác và Ph. Ăngghen sáng tạo nên? Cách hỏi 3: Phát kiến vĩ đại của C. Mác và Ph. Ăngghen trong Kinh tế chính trị? Cách hỏi 4: Phát kiến vĩ đại nào của Các Mác và Ph. Ăngghen là sự khẳng định về phương diện kinh tế sự diệt vong không tránh khỏi của chủ nghĩa tư bản và sự ra đời tất yếu của chủ nghĩa xã hội? Cách hỏi 5: Học thuyết nào của Các Mác và Ph. Ăngghen chỉ rõ bản chất của chế độ làm thuê trong chế độ tư bản, chứng minh một cách khoa học về loại “hàng hoá đặc biệt”, hàng hoá sức lao động của công nhân mà nhà tư bản mua và có những thủ đoạn tinh vi để chiếm đoạt giá trị mới do nó sinh ra?",
         "options": {
           "A": "Chủ nghĩa duy vật lịch sử",
           "B": "Phép biện chứng duy vật",
@@ -811,7 +811,7 @@
         "content": "Học thuyết giá trị thặng dư là phát kiến vĩ đại của C.Mác và Ph.Ăngghen trong khoa học nào?",
         "options": {
           "A": "Triết học Mác - Lênin",
-          "B": "Kinh tế chính tri ̣ Mác - Lênin",
+          "B": "Kinh tế chính trị Mác - Lênin",
           "C": "Chủ nghĩa xã hội khoa học",
           "D": "Chủ nghĩa xã hội không tưởng"
         },
@@ -821,7 +821,7 @@
         "id": 75,
         "content": "Cơ sở lý luận của phát kiến “học thuyết giá trị thặng dư” của Các Mác và Ph. Ăngghen?",
         "options": {
-          "A": "Chu ̉ nghĩa duy vật lịch sử",
+          "A": "Chủ nghĩa duy vật lịch sử",
           "B": "Phép biện chứng duy vật",
           "C": "Học thuyết giá trị thặng dư",
           "D": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân"
@@ -830,12 +830,12 @@
       },
       {
         "id": 76,
-        "content": "Phát kiến vĩ đại thứ ba của Các Mác và Ph. Ăngghen?",
+        "content": "Phát kiến vĩ đại thứ ba của Các Mác và Ph. Ăngghen? Cách hỏi 2: Phát kiến vĩ đại của C. Mác và Ph. Ăngghen trong Chủ nghĩa xã hội khoa học? Cách hỏi 3: Học thuyết nào của Các Mác và Ph. Ăngghen đã luận chứng và khẳng định về phương diện chính trị - xã hội sự diệt vong không tránh khỏi của chủ nghĩa tư bản và sự thắng lợi tất yếu của chủ nghĩa xã hội? Cách hỏi 4: Học thuyết nào của Các Mác và Ph. Ăngghen đã khắc phục hoàn toàn những hạn chế có tính lịch sử của chủ nghĩa xã hội không tưởng - phê phán Pháp? Cách hỏi 5: Phát kiến nào của C.Mác và Ph.Ăngghen chỉ ra những hạn chế có tính lịch sử của chủ nghĩa xã hội không tưởng?",
         "options": {
           "A": "Chủ nghĩa duy vật lịch sử",
           "B": "Học thuyết giá trị thặng dư",
           "C": "Học thuyết giá trị",
-          "D": "Học thuyết về sư ́ mệnh lịch sư ̉ toàn thế giới của giai cấp công nhân"
+          "D": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân"
         },
         "correct_answer": "D"
       },
@@ -856,7 +856,7 @@
         "options": {
           "A": "Triết học Mác - Lênin",
           "B": "Kinh tế chính trị Mác - Lênin",
-          "C": "Chu ̉ nghĩa xã hội khoa học",
+          "C": "Chủ nghĩa xã hội khoa học",
           "D": "Chủ nghĩa xã hội không tưởng"
         },
         "correct_answer": "C"
@@ -896,7 +896,7 @@
       },
       {
         "id": 82,
-        "content": "Sự ra đời của tác phẩm nào đã đánh dấu sự hình thành về cơ bản lý luận của chủ nghĩa Mác bao gồm ba bộ phận hợp thành: Triết học, Kinh tế chính trị học và Chủ nghĩa xã hội khoa học?",
+        "content": "Sự ra đời của tác phẩm nào đã đánh dấu sự hình thành về cơ bản lý luận của chủ nghĩa Mác bao gồm ba bộ phận hợp thành: Triết học, Kinh tế chính trị học và Chủ nghĩa xã hội khoa học? Cách hỏi 2: Tác phẩm cơ bản, chủ yếu của chủ nghĩa xã hội khoa học? Cách hỏi 3: Tác phẩm nào đánh dấu sự ra đời của chủ nghĩa xã hội khoa học? Cách hỏi 4: Tác phẩm nào là là ngọn cờ dẫn dắt giai cấp công nhân và nhân dân lao động toàn thế giới trong cuộc đấu tranh chống chủ nghĩa tư bản, giải phóng loài người vĩnh viễn thoát khỏi mọi áp bức, bóc lột giai cấp, bảo đảm cho loài người được thực sự sống trong hòa bình, tự do và hạnh phúc? Cách hỏi 5: Tác phẩm nào đã nêu và phân tích một cách có hệ thống lịch sử và lôgic hoàn chỉnh về những vấn đề cơ bản nhất, đầy đủ, xúc tích và chặt chẽ nhất, thâu tóm hầu như toàn bộ những luận điểm của chủ nghĩa xã hội khoa học? Cách hỏi 6: Lý thuyết phân kỳ hình thái kinh tế - xã hội cộng sản chủ nghĩa lần đầu tiên được đề cập trong tác phẩm nào?",
         "options": {
           "A": "Hệ tư tưởng Đức",
           "B": "Tuyên ngôn của Đảng Cộng sản",
@@ -1087,14 +1087,14 @@
         "options": {
           "A": "Hồ Chí Minh",
           "B": "Ph.Ăngghen",
-          "C": "I.Lênin",
+          "C": "V.I.Lênin",
           "D": "Các Mác"
         },
         "correct_answer": "C"
       },
       {
         "id": 100,
-        "content": "Điền từ vào chỗ trống: Cách mạng Tháng Mười Nga (1917) thành công đã mở ra một thời đại mới - thời đại quá độ từ \ttrên phạm vi toàn thế giới.",
+        "content": "Điền từ vào chỗ trống: Cách mạng Tháng Mười Nga (1917) thành công đã mở ra một thời đại mới - thời đại quá độ từ ___ trên phạm vi toàn thế giới.",
         "options": {
           "A": "Chủ nghĩa xã hội lên chủ nghĩa cộng sản",
           "B": "Phong kiến lên chủ nghĩa xã hội",
@@ -1120,7 +1120,7 @@
         "options": {
           "A": "Các Mác",
           "B": "Ph. Ăngghen",
-          "C": "I. Lênin",
+          "C": "V.I. Lênin",
           "D": "Các Mác và Ph. Ăngghen"
         },
         "correct_answer": "C"
@@ -1186,8 +1186,8 @@
         "options": {
           "A": "Các Mác",
           "B": "Các Mác và Ph. Ăngghen",
-          "C": "I. Lênin",
-          "D": "Mác, Ph. Ăngghen và V.I. Lênin"
+          "C": "V.I. Lênin",
+          "D": "C. Mác, Ph. Ăngghen và V.I. Lênin"
         },
         "correct_answer": "C"
       },
@@ -1303,11 +1303,11 @@
       },
       {
         "id": 119,
-        "content": "Phương pháp luận chung nhất được sử dụng để nghiên cứu chủ nghĩa xã hội khoa học?\nCách hỏi 2: Chủ nghĩa xã hội khoa học đã sử dụng phương pháp luận chung nhất nào của Triết học Mác – Lênin để luận giải đúng đắn, khoa học về sứ mệnh lịch sử của giai cấp công nhân?",
+        "content": "Phương pháp luận chung nhất được sử dụng để nghiên cứu chủ nghĩa xã hội khoa học? Cách hỏi 2: Chủ nghĩa xã hội khoa học đã sử dụng phương pháp luận chung nhất nào của Triết học Mác – Lênin để luận giải đúng đắn, khoa học về sứ mệnh lịch sử của giai cấp công nhân?",
         "options": {
           "A": "Chủ nghĩa duy vật biện chứng",
-          "B": "Chủ nghĩa duy vật lịch sử",
-          "C": "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử của Triết học Mác – Lênin",
+          "B": "Chủ nghĩa duy vật lịch sử,",
+          "C": "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử của Triết học Mác - Lênin",
           "D": "Chủ nghĩa duy tâm"
         },
         "correct_answer": "C"
@@ -1327,11 +1327,11 @@
   },
   {
     "chapter": 2,
-    "chapter_title": "Chương 2: SỨ MỆNH LỊCH SỬ CỦA GIAI CẤP CÔNG NHÂN (120 câu)",
+    "chapter_title": "SỨ MỆNH LỊCH SỬ CỦA GIAI CẤP CÔNG NHÂN",
     "questions": [
       {
         "id": 1,
-        "content": "Nội dung chủ yếu, điểm căn bản của chủ nghĩa Mác – Lênin?\nCách hỏi 2: Phạm trù trung tâm, nguyên lý xuất phát của chủ nghĩa xã hội khoa học?\nCách hỏi 3: Nội dung trọng điểm của cuộc đấu tranh tư tưởng lý luận thời đại ngày nay?",
+        "content": "Nội dung chủ yếu, điểm căn bản của chủ nghĩa Mác – Lênin? Cách hỏi 2: Phạm trù trung tâm, nguyên lý xuất phát của chủ nghĩa xã hội khoa học? Cách hỏi 3: Nội dung trọng điểm của cuộc đấu tranh tư tưởng lý luận thời đại ngày nay?",
         "options": {
           "A": "Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
           "B": "Hình thái kinh tế - xã hội cộng sản chủ nghĩa",
@@ -1342,7 +1342,7 @@
       },
       {
         "id": 2,
-        "content": "Giai cấp nào là con đẻ của nền đại công nghiệp tư bản chủ nghĩa?\nCách hỏi 2: Giai cấp nào đại biểu cho lực lượng sản xuất tiên tiến?\nCách hỏi 3: Giai cấp nào đại biểu cho phương thức sản xuất hiện đại?\nCách hỏi 4: Giai cấp nào không sở hữu tư liệu sản xuất chủ yếu, buộc phải bán sức lao động cho nhà tư bản và bị nhà tư bản bóc lột giá trị thặng dư?\nCách hỏi 5: Giai cấp nào là sản phẩm của bản thân nền đại công nghiệp tư bản chủ nghĩa?\nCách hỏi 6: Giai cấp nào là sản phẩm xã hội của quá trình phát triển tư bản chủ nghĩa? Cách hỏi 7: Theo Các Mác và Ph. Ăngghen, giai cấp nào “cũng là một phát minh của thời đại mới, giống như máy móc vậy”?\nCách hỏi 8: Theo Các Mác và Ph. Ăngghen, giai cấp nào “buộc phải tự bán mình để kiếm ăn từng bữa một, là một hàng hóa, tức là một món hàng đem bán như bất cứ món hàng nào khác, vì thế, họ phải chịu hết mọi sự may rủi của cạnh tranh, mọi sự lên xuống của thị trường”?\nCách hỏi 9: Giai cấp nào chỉ có thể sống với điều kiện là kiếm được việc làm, và chỉ kiếm được việc làm, nếu lao động của họ làm tăng thêm tư bản?\nCách hỏi 10: Lực lượng nào là đại biểu cho lực lượng sản xuất tiên tiến, quyết định sự tồn tại và phát triển của xã hội hiện đại?",
+        "content": "Giai cấp nào là con đẻ của nền đại công nghiệp tư bản chủ nghĩa? Cách hỏi 2: Giai cấp nào đại biểu cho lực lượng sản xuất tiên tiến? Cách hỏi 3: Giai cấp nào đại biểu cho phương thức sản xuất hiện đại? Cách hỏi 4: Giai cấp nào không sở hữu tư liệu sản xuất chủ yếu, buộc phải bán sức lao động cho nhà tư bản và bị nhà tư bản bóc lột giá trị thặng dư? Cách hỏi 5: Giai cấp nào là sản phẩm của bản thân nền đại công nghiệp tư bản chủ nghĩa? Cách hỏi 6: Giai cấp nào là sản phẩm xã hội của quá trình phát triển tư bản chủ nghĩa? Cách hỏi 7: Theo Các Mác và Ph. Ăngghen, giai cấp nào “cũng là một phát minh của thời đại mới, giống như máy móc vậy”? Cách hỏi 8: Theo Các Mác và Ph. Ăngghen, giai cấp nào “buộc phải tự bán mình để kiếm ăn từng bữa một, là một hàng hóa, tức là một món hàng đem bán như bất cứ món hàng nào khác, vì thế, họ phải chịu hết mọi sự may rủi của cạnh tranh, mọi sự lên xuống của thị trường”? Cách hỏi 9: Giai cấp nào chỉ có thể sống với điều kiện là kiếm được việc làm, và chỉ kiếm được việc làm, nếu lao động của họ làm tăng thêm tư bản? Cách hỏi 10: Lực lượng nào là đại biểu cho lực lượng sản xuất tiên tiến, quyết định sự tồn tại và phát triển của xã hội hiện đại?",
         "options": {
           "A": "Giai cấp tư sản",
           "B": "Giai cấp công nhân",
@@ -1408,7 +1408,7 @@
       },
       {
         "id": 8,
-        "content": "Điền từ vào chỗ trống để hoàn thiện luận điểm sau của Các Mác và Ph. Ăngghen: Trong công trường thủ công và trong nghề thủ công, người công nhân sử dụng công cụ của mình còn trong công xưởng thì người công nhân phải   .",
+        "content": "Điền từ vào chỗ trống để hoàn thiện luận điểm sau của Các Mác và Ph. Ăngghen: Trong công trường thủ công và trong nghề thủ công, người công nhân sử dụng công cụ của mình còn trong công xưởng thì người công nhân phải ___.",
         "options": {
           "A": "Làm việc cùng máy móc",
           "B": "Phục vụ máy móc",
@@ -1430,7 +1430,7 @@
       },
       {
         "id": 10,
-        "content": "Theo Các Mác và Ph. Ăngghen: Trong công trường thủ công và trong nghề thủ công, người công nhân sử dụng công cụ của mình, còn trong công xưởng thì người công nhân phải phục vụ máy móc. Luận điểm này thể hiện rõ đặc trưng của giai cấp nào?\nCách hỏi 2: Theo C.Mác và Ph.Ăngghen, công nhân công nghiệp công xưởng là bộ phận tiêu biểu cho giai cấp nào?",
+        "content": "Theo Các Mác và Ph. Ăngghen: Trong công trường thủ công và trong nghề thủ công, người công nhân sử dụng công cụ của mình, còn trong công xưởng thì người công nhân phải phục vụ máy móc. Luận điểm này thể hiện rõ đặc trưng của giai cấp nào? Cách hỏi 2: Theo C.Mác và Ph.Ăngghen, công nhân công nghiệp công xưởng là bộ phận tiêu biểu cho giai cấp nào?",
         "options": {
           "A": "Giai cấp tư sản",
           "B": "Giai cấp tiểu tư sản",
@@ -1452,7 +1452,7 @@
       },
       {
         "id": 12,
-        "content": "Trong quan hệ sản xuất tư bản chủ nghĩa, giai cấp công nhân có đặc điểm nào? Cách hỏi 2: Xét trong quan hệ sản xuất tư bản chủ nghĩa, địa vị của giai cấp công nhân được xác định như thế nào?\nCách hỏi 3: Điều gì khiến cho giai cấp công nhân trở thành giai cấp đối kháng với giai cấp tư sản?",
+        "content": "Trong quan hệ sản xuất tư bản chủ nghĩa, giai cấp công nhân có đặc điểm nào? Cách hỏi 2: Xét trong quan hệ sản xuất tư bản chủ nghĩa, địa vị của giai cấp công nhân được xác định như thế nào? Cách hỏi 3: Điều gì khiến cho giai cấp công nhân trở thành giai cấp đối kháng với giai cấp tư sản?",
         "options": {
           "A": "Không sở hữu tư liệu sản xuất chủ yếu của xã hội",
           "B": "Phải bán sức lao động cho nhà tư bản",
@@ -1705,7 +1705,7 @@
       },
       {
         "id": 35,
-        "content": "Tính chất xã hội hóa cao của lực lượng sản xuất phù hợp với quan hệ sản xuất dựa trên chế độ sở hữu nào?\nCách hỏi 2: Khi giai cấp công nhân thực hiện sứ mệnh lịch sử trên lĩnh vực kinh tế, hình thức sở hữu nào là nền tảng, tiêu biểu cho lợi ích của toàn xã hội?",
+        "content": "Tính chất xã hội hóa cao của lực lượng sản xuất phù hợp với quan hệ sản xuất dựa trên chế độ sở hữu nào? Cách hỏi 2: Khi giai cấp công nhân thực hiện sứ mệnh lịch sử trên lĩnh vực kinh tế, hình thức sở hữu nào là nền tảng, tiêu biểu cho lợi ích của toàn xã hội?",
         "options": {
           "A": "Chế độ tư hữu các tư liệu sản xuất chủ yếu của xã hội",
           "B": "Chế độ công hữu các tư liệu sản xuất chủ yếu",
@@ -1716,7 +1716,7 @@
       },
       {
         "id": 36,
-        "content": "Chủ thể chiếm hữu tư liệu sản xuất chủ yếu trong chế độ tư bản chủ nghĩa?\nCách hỏi 2: Đại biểu cho quan hệ sản xuất chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất trong phương thức sản xuất tư bản chủ nghĩa?",
+        "content": "Chủ thể chiếm hữu tư liệu sản xuất chủ yếu trong chế độ tư bản chủ nghĩa? Cách hỏi 2: Đại biểu cho quan hệ sản xuất chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất trong phương thức sản xuất tư bản chủ nghĩa?",
         "options": {
           "A": "Giai cấp công nhân",
           "B": "Giai cấp địa chủ",
@@ -2046,7 +2046,7 @@
       },
       {
         "id": 66,
-        "content": "Điều kiện nào quyết định giai cấp công nhân chiến thắng trong cuộc đấu tranh chống lại giai cấp tư sản?\nCách hỏi 2: Phong trào đấu tranh của giai cấp công nhân thật sự mang tính chất chính trị khi nào?",
+        "content": "Điều kiện nào quyết định giai cấp công nhân chiến thắng trong cuộc đấu tranh chống lại giai cấp tư sản? Cách hỏi 2: Phong trào đấu tranh của giai cấp công nhân thật sự mang tính chất chính trị khi nào?",
         "options": {
           "A": "Tăng năng suất lao động, tạo ra nhiều sản phẩm cho xã hội",
           "B": "Giác ngộ lý luận khoa học, cách mạng là chủ nghĩa Mác - Lênin; có chính Đảng lãnh đạo",
@@ -2321,7 +2321,7 @@
       },
       {
         "id": 91,
-        "content": "Quan điểm của Đảng ta về giai cấp công nhân Việt Nam?\nCách hỏi 2: Khái niệm giai cấp công nhân Việt Nam theo quan điểm của Đảng ta?",
+        "content": "Quan điểm của Đảng ta về giai cấp công nhân Việt Nam? Cách hỏi 2: Khái niệm giai cấp công nhân Việt Nam theo quan điểm của Đảng ta?",
         "options": {
           "A": "Là một lực lượng xã hội to lớn, đang phát triển",
           "B": "Bao gồm những người lao động chân tay và trí óc, làm công hưởng lương trong các loại hình sản xuất kinh doanh và dịch vụ công nghiệp",
@@ -2653,11 +2653,11 @@
   },
   {
     "chapter": 3,
-    "chapter_title": "Chương 3: CHỦ NGHĨA XÃ HỘI VÀ THỜI KỲ QUÁ ĐỘ LÊN CHỦ NGHĨA XÃ HỘI",
+    "chapter_title": "CHỦ NGHĨA XÃ HỘI VÀ THỜI KỲ QUÁ ĐỘ LÊN CHỦ NGHĨA XÃ HỘI",
     "questions": [
       {
         "id": 1,
-        "content": "Chủ nghĩa xã hội là gì?\nCách hỏi 2: Bốn góc độ khi tiếp cận chủ nghĩa xã hội khoa học là gì?",
+        "content": "Chủ nghĩa xã hội là gì? Cách hỏi 2: Bốn góc độ khi tiếp cận chủ nghĩa xã hội khoa học là gì?",
         "options": {
           "A": "Là phong trào thực tiễn, phong trào đấu tranh của nhân dân lao động chống lại áp bức, bất công, chống các giai cấp thống trị",
           "B": "Là trào lưu tư tưởng, lý luận phản ánh lý tưởng giải phóng nhân dân lao động khỏi áp bức, bóc lột, bất công",
@@ -2768,7 +2768,7 @@
       },
       {
         "id": 11,
-        "content": "Điền từ thích hợp vào chỗ trống để hoàn thiện luận điểm của Các Mác: Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ (1)   từ xã hội này sang xã hội kia. Thích ứng với thời kỳ ấy là một thời kỳ quá độ chính trị, và nhà nước của thời kỳ ấy không thể là cái gì khác hơn là nền (2)    của (3)   .",
+        "content": "Điền từ thích hợp vào chỗ trống để hoàn thiện luận điểm của Các Mác: Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ (1) ___ từ xã hội này sang xã hội kia. Thích ứng với thời kỳ ấy là một thời kỳ quá độ chính trị, và nhà nước của thời kỳ ấy không thể là cái gì khác hơn là nền (2) ___ của (3) ___.",
         "options": {
           "A": "(1) Quá độ , (2) dân chủ tư sản, (3) giai cấp công nhân",
           "B": "(1) Cải biến cách mạng, (2) chuyên chính cách mạng, (3) giai cấp nông dân",
@@ -2779,7 +2779,7 @@
       },
       {
         "id": 12,
-        "content": "Theo quan điểm của các nhà sáng lập chủ nghĩa xã hội khoa học, để đi lên chủ nghĩa xã hội tất yếu phải trải qua?\nCách hỏi 2: Theo Chủ nghĩa Mác - Lênin, giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ cải biến cách mạng từ xã hội này sang xã hội kia, được gọi là?",
+        "content": "Theo quan điểm của các nhà sáng lập chủ nghĩa xã hội khoa học, để đi lên chủ nghĩa xã hội tất yếu phải trải qua? Cách hỏi 2: Theo Chủ nghĩa Mác - Lênin, giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ cải biến cách mạng từ xã hội này sang xã hội kia, được gọi là?",
         "options": {
           "A": "Thời kỳ quá độ",
           "B": "Chủ nghĩa tư bản",
@@ -2834,7 +2834,7 @@
       },
       {
         "id": 17,
-        "content": "Điều kiện kinh tế dẫn tới sự ra đời của chủ nghĩa xã hội?",
+        "content": "Điều kiện kinh tế dẫn tới sự ra đời của chủ nghĩa xã hội? Cách hỏi 2: Nguyên nhân sâu xa dẫn đến sự thay thế hình thái kinh tế - xã hội tư bản chủ nghĩa bằng hình thái kinh tế - xã hội cộng sản chủ nghĩa? Cách hỏi 3: Nguyên nhân của cách mạng xã hội chủ nghĩa là gì?",
         "options": {
           "A": "Mâu thuẫn giữa tính chất xã hội hóa của lực lượng sản xuất với quan hệ sản xuất tư bản chủ nghĩa dựa trên chế độ công hữu tư bản chủ nghĩa",
           "B": "Nền sản xuất ngày càng mang tính chất tư nhân hóa cao độ, mâu thuẫn với quan hệ sản xuất dựa trên chế độ sở hữu công hữu về tư liệu sản xuất",
@@ -2900,7 +2900,7 @@
       },
       {
         "id": 23,
-        "content": "Giai đoạn đầu (giai đoạn thấp) của hình thái kinh tế - xã hội công sản chủ nghĩa có mấy đặc trưng cơ bản?\nCách hỏi 2: Chủ nghĩa xã hội có mấy đặc trưng cơ bản?",
+        "content": "Giai đoạn đầu (giai đoạn thấp) của hình thái kinh tế - xã hội công sản chủ nghĩa có mấy đặc trưng cơ bản? Cách hỏi 2: Chủ nghĩa xã hội có mấy đặc trưng cơ bản?",
         "options": {
           "A": "05 đặc trưng",
           "B": "06 đặc trưng",
@@ -2911,7 +2911,7 @@
       },
       {
         "id": 24,
-        "content": "Sự khác biệt về chất giữa hình thái kinh tế - xã hội cộng sản chủ nghĩa so với các hình thái kinh tế - xã hội trước đó?",
+        "content": "Sự khác biệt về chất giữa hình thái kinh tế - xã hội cộng sản chủ nghĩa so với các hình thái kinh tế - xã hội trước đó? Cách hỏi 2: “Sự phát triển tự do của mỗi người là điều kiện phát triển tự do của tất cả mọi người” là khẳng định của Các Mác và Ph. Ăngghen khi nói đến đặc trưng nào của chủ nghĩa xã hội?",
         "options": {
           "A": "Chủ nghĩa xã hội giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội, giải phóng con người, tạo điều kiện để con người phát triển toàn diện",
           "B": "Chủ nghĩa xã hội giải phóng đại đa số con người, những người lao động theo con đường cách mạng tư sản",
@@ -2966,11 +2966,11 @@
       },
       {
         "id": 29,
-        "content": "Khi phân tích về thời kì quá độ lên chủ nghĩa xã hội, ai là người đầu tiên đặt vấn đề phải học tập các kinh nghiệm tổ chức, quản lí kinh tế của chủ nghĩa tư bản để cải tạo nền kinh tế tiểu nông lạc hậu?",
+        "content": "Khi phân tích về thời kì quá độ lên chủ nghĩa xã hội, ai là người đầu tiên đặt vấn đề phải học tập các kinh nghiệm tổ chức, quản lí kinh tế của chủ nghĩa tư bản để cải tạo nền kinh tế tiểu nông lạc hậu? Cách hỏi 2: Ai là người đưa ra quan điểm: “Trong một nước tiểu nông, trước hết các đồng chí phải bắc những chiếc cầu nhỏ vững chắc, đi xuyên qua chủ nghĩa tư bản nhà nước, tiến lên chủ nghĩa xã hội”? Cách hỏi 3: Ai cho rằng: “Dùng cả hai tay mà lấy những cái tốt của nước ngoài: Chính quyền Xô viết + trật tự ở đường sắt Phổ + kĩ thuật và cách tổ chức các tơ-rớt ở Mỹ + ngành giáo dục quốc dân Mỹ etc. etc.++ = (tổng số) = chủ nghĩa xã hội”? Cách hỏi 4: “Người ta chỉ có thể trở thành người cộng sản khi biết làm giàu trí óc của mình bằng sự hiểu biết tất cả những kho tàng tri thức mà nhân loại đã tạo ra” là câu nói của ai? Cách hỏi 5: Người đầu tiên đưa chủ nghĩa xã hội từ lí thuyết thành thực tiễn sinh động?",
         "options": {
           "A": "Các Mác",
           "B": "Ph. Ăngghen",
-          "C": "I. Lênin",
+          "C": "V.I. Lênin",
           "D": "Các Mác và Ph. Ăngghen"
         },
         "correct_answer": "C"
@@ -3112,28 +3112,26 @@
         "content": "Theo quan điểm của chủ nghĩa Mác - Lênin, từ chủ nghĩa tư bản lên chủ nghĩa xã hội tất yếu phải trải qua thời kỳ nào?",
         "options": {
           "A": "Quá độ kinh tế",
-          "B": "Chuyên chính vô sản"
+          "B": "Chuyên chính vô sản",
+          "C": "Đấu tranh giai cấp",
+          "D": "Quá độ chính trị"
         },
         "correct_answer": "D"
       },
       {
         "id": 43,
-        "content": "Các hình thức quá độ lên chủ nghĩa xã hội?",
+        "content": "Các hình thức quá độ lên chủ nghĩa xã hội? Cách hỏi 2: Quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản trải qua những hình thức nào? Cách hỏi 3: Điền từ thích hợp vào chỗ trống: Các nhà sáng lập chủ nghĩa xã hội khoa học phân biệt hai loại quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản là quá độ ___ đối với những nước đã trải qua chủ nghĩa tư bản phát triển và quá độ ___ đối với những nước chưa trải qua chủ nghĩa tư bản phát triển.",
         "options": {
-          "A": "Đấu tranh giai cấp",
-          "B": "Quá độ chính trị",
-          "C": "Cách hỏi 2: Quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản trải qua những hình thức nào?",
-          "D": "Cách hỏi 3: Điền từ thích hợp vào chỗ trống: Các nhà sáng lập chủ nghĩa xã hội khoa học phân biệt hai loại quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản là quá độ   đối với những nước đã trải qua chủ nghĩa tư bản phát triển và quá độ   đối với những nước chưa trải qua chủ nghĩa tư bản phát triển.",
-          "E": "Gián tiếp - trực tiếp",
-          "F": "Trực tiếp - gián tiếp",
-          "G": "Tiệm tiến - tuyệt đối",
-          "H": "Tuyệt đối - tương đối"
+          "A": "Gián tiếp - trực tiếp",
+          "B": "Trực tiếp - gián tiếp",
+          "C": "Tiệm tiến - tuyệt đối",
+          "D": "Tuyệt đối - tương đối"
         },
         "correct_answer": "B"
       },
       {
         "id": 44,
-        "content": "Theo các nhà sáng lập chủ nghĩa xã hội khoa học, quá đô ̣ trực tiếp từ chủ nghĩa tư bản lên chủ nghĩa xã hội đối với những quốc gia nào?",
+        "content": "Theo các nhà sáng lập chủ nghĩa xã hội khoa học, quá độ trực tiếp từ chủ nghĩa tư bản lên chủ nghĩa xã hội đối với những quốc gia nào?",
         "options": {
           "A": "Chưa trải qua chủ nghĩa tư bản phát triển",
           "B": "Chưa trải qua thời kỳ phong kiến",
@@ -3144,7 +3142,7 @@
       },
       {
         "id": 45,
-        "content": "Theo các nhà sáng lập chủ nghĩa xã hội khoa học, quá đô ̣ gián tiếp từ chủ nghĩa tư bản lên chủ nghĩa xã hội đối với những quốc gia nào?",
+        "content": "Theo các nhà sáng lập chủ nghĩa xã hội khoa học, quá độ gián tiếp từ chủ nghĩa tư bản lên chủ nghĩa xã hội đối với những quốc gia nào?",
         "options": {
           "A": "Chưa trải qua chủ nghĩa tư bản phát triển",
           "B": "Chưa trải qua thời kỳ phong kiến",
@@ -3276,11 +3274,12 @@
       },
       {
         "id": 57,
-        "content": "Xuất phát từ một xã hội vốn là thuộc địa, nửa phong kiến, lực lượng sản xuất rất thấp, bị chiến tranh tàn phá nặng nề",
+        "content": "Việt Nam đi lên chủ nghĩa xã hội có những đặc trưng nào?",
         "options": {
-          "A": "Cuộc cách mạng khoa học và công nghệ hiện đại đang diễn ra mạnh mẽ",
-          "B": "Thời đại ngày nay vẫn là thời đại quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội",
-          "C": "Cả A, B, C"
+          "A": "Xuất phát từ một xã hội vốn là thuộc địa, nửa phong kiến, lực lượng sản xuất rất thấp, bị chiến tranh tàn phá nặng nề",
+          "B": "Cuộc cách mạng khoa học và công nghệ hiện đại đang diễn ra mạnh mẽ",
+          "C": "Thời đại ngày nay vẫn là thời đại quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội",
+          "D": "Cả A, B, C"
         },
         "correct_answer": "D"
       },
@@ -3310,7 +3309,7 @@
         "id": 60,
         "content": "Thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta bắt đầu từ khi nào?",
         "options": {
-          "A": "Từ năm 1954 ở miền Bắc và từ năm 1975 trên phạm vi ca ̉ nước",
+          "A": "Từ năm 1954 ở miền Bắc và từ năm 1975 trên phạm vi cả nước",
           "B": "Từ năm 1975 ở miền Bắc và từ năm 1954 ở miền Nam",
           "C": "Từ năm 1955 ở miền Bắc và từ năm 1974 ở miền Nam",
           "D": "Từ năm 1956 ở miền Bắc và từ năm 1975 trên phạm vi cả nước"
@@ -3484,13 +3483,12 @@
       },
       {
         "id": 76,
-        "content": "Tại Đại hội XI (2011) đã xác định phương hướng trên lĩnh vực an ninh - quốc phòng",
+        "content": "Tại Đại hội XI (2011) đã xác định phương hướng trên lĩnh vực an ninh - quốc phòng về con đường quá độ lên chủ nghĩa xã hội ở nước ta?",
         "options": {
-          "A": "về con đường quá độ lên chủ nghĩa xã hội ở nước ta?",
-          "B": "Chủ động và tích cực hội nhập quốc tế",
-          "C": "Xây dựng nền dân chủ xã hội chủ nghĩa, thực hiện đại đoàn kết toàn dân tộc",
-          "D": "Bảo đảm vững chắc quốc phòng và an ninh quốc gia, trật tự, an toàn xã hội",
-          "E": "Thực hiện đường lối đối ngoại độc lập, tự chủ, hoà bình, hữu nghị, hợp tác"
+          "A": "Chủ động và tích cực hội nhập quốc tế",
+          "B": "Xây dựng nền dân chủ xã hội chủ nghĩa, thực hiện đại đoàn kết toàn dân tộc",
+          "C": "Bảo đảm vững chắc quốc phòng và an ninh quốc gia, trật tự, an toàn xã hội",
+          "D": "Thực hiện đường lối đối ngoại độc lập, tự chủ, hoà bình, hữu nghị, hợp tác"
         },
         "correct_answer": "C"
       },
@@ -3597,7 +3595,7 @@
   },
   {
     "chapter": 4,
-    "chapter_title": "Chương 4: DÂN CHỦ XÃ HỘI CHỦ NGHĨA VÀ NHÀ NƯỚC XÃ HỘI CHỦ NGHĨA",
+    "chapter_title": "DÂN CHỦ XÃ HỘI CHỦ NGHĨA VÀ NHÀ NƯỚC XÃ HỘI CHỦ NGHĨA",
     "questions": [
       {
         "id": 1,
@@ -3639,9 +3637,7 @@
           "A": "Khi chế độ phong kiến chấm dứt",
           "B": "Khi nền văn minh nhân loại phát triển",
           "C": "Khi nhà nước tiêu vong",
-          "D": "Khi xuất hiện toàn cầu hóa",
-          "E": "Cách hỏi khác: Dân chủ là một phạm trù lịch sử trong trường hợp nào?",
-          "F": "Đáp án: Khi dân chủ là một hình thái nhà nước (một hình thức tổ chức thiết chế chính trị)"
+          "D": "Khi xuất hiện toàn cầu hóa"
         },
         "correct_answer": "C"
       },
@@ -3652,8 +3648,7 @@
           "A": "Mang tính lịch sử",
           "B": "Chỉ tồn tại trong xã hội xã hội chủ nghĩa",
           "C": "Bị giới hạn bởi giai cấp",
-          "D": "Là phạm trù vĩnh viễn",
-          "E": "Cách hỏi khác: Dân chủ là một phạm trù vĩnh viễn trong trường hợp nào? Đáp án: Khi dân chủ là một giá trị xã hội"
+          "D": "Là phạm trù vĩnh viễn"
         },
         "correct_answer": "D"
       },
@@ -3714,7 +3709,7 @@
       },
       {
         "id": 11,
-        "content": "Nhu cầu về dân chủ xuất hiện sớm nhất trong hình thái xã hội nào?\nCách hỏi 2: Trong xã hội nào đã xuất hiện hình thức manh nha của dân chủ?\nCách hỏi 3: “Dân chủ nguyên thủy” hay “dân chủ quân sự” là hình thức dân chủ xuất hiện trong xã hội nào?",
+        "content": "Nhu cầu về dân chủ xuất hiện sớm nhất trong hình thái xã hội nào? Cách hỏi 2: Trong xã hội nào đã xuất hiện hình thức manh nha của dân chủ? Cách hỏi 3: “Dân chủ nguyên thủy” hay “dân chủ quân sự” là hình thức dân chủ xuất hiện trong xã hội nào?",
         "options": {
           "A": "Chế độ chiếm hữu nô lệ",
           "B": "Chế độ cộng sản nguyên thủy",
@@ -3725,7 +3720,7 @@
       },
       {
         "id": 12,
-        "content": "Ph. Ăngghen gọi hình thức dân chủ trong chế độ cộng sản nguyên thủy là gì?\nCách hỏi 2: Hình thức manh nha của dân chủ được gọi là gì?",
+        "content": "Ph. Ăngghen gọi hình thức dân chủ trong chế độ cộng sản nguyên thủy là gì? Cách hỏi 2: Hình thức manh nha của dân chủ được gọi là gì?",
         "options": {
           "A": "Dân chủ xã hội",
           "B": "Dân chủ nguyên thủy hay dân chủ quân sự",
@@ -3741,8 +3736,7 @@
           "A": "Dân chủ xã hội chủ nghĩa",
           "B": "Dân chủ tư sản",
           "C": "Dân chủ chủ nô",
-          "D": "Dân chủ cộng hòa",
-          "E": "Cách hỏi khác: Nền dân chủ (chế độ dân chủ) đầu tiên ra đời trong chế độ xã hội nào? Đáp án: Chiếm hữu nô lệ"
+          "D": "Dân chủ cộng hòa"
         },
         "correct_answer": "C"
       },
@@ -4067,7 +4061,7 @@
       },
       {
         "id": 43,
-        "content": "Điền vào chỗ trống để hoàn thành luận điểm sau về dân chủ vô sản: Dân chủ vô sản là chế độ dân chủ vì lợi ích của \t.",
+        "content": "Điền vào chỗ trống để hoàn thành luận điểm sau về dân chủ vô sản: Dân chủ vô sản là chế độ dân chủ vì lợi ích của ___.",
         "options": {
           "A": "Đa số",
           "B": "Thiểu số",
@@ -4210,11 +4204,12 @@
       },
       {
         "id": 56,
-        "content": "Nguyên nhân sâu xa dẫn đến sự ra đời của các phong trào đấu tranh vô sản? Tác động của các cuộc cách mạng công nghiệp",
+        "content": "Nguyên nhân sâu xa dẫn đến sự ra đời của các phong trào đấu tranh vô sản? Cách hỏi 2: Mâu thuẫn cơ bản của xã hội tư bản chủ nghĩa dẫn tới khủng hoảng kinh tế và đấu tranh giai cấp là gì? Cách hỏi 3: Nguyên nhân trực tiếp dẫn đến sự xuất hiện các cuộc khủng hoảng kinh tế trong chủ nghĩa tư bản là gì?",
         "options": {
-          "A": "Xu hướng mở rộng thị trường tiêu thụ toàn cầu",
-          "B": "Mâu thuẫn gay gắt giữa quan hệ sản xuất tư bản tư nhân về tư liệu sản xuất với tính chất xã hội hóa ngày càng cao của lực lượng sản xuất",
-          "C": "Tự do thương mại và đầu tư quốc tế"
+          "A": "Tác động của các cuộc cách mạng công nghiệp",
+          "B": "Xu hướng mở rộng thị trường tiêu thụ toàn cầu",
+          "C": "Mâu thuẫn gay gắt giữa quan hệ sản xuất tư bản tư nhân về tư liệu sản xuất với tính chất xã hội hóa ngày càng cao của lực lượng sản xuất",
+          "D": "Tự do thương mại và đầu tư quốc tế"
         },
         "correct_answer": "C"
       },
@@ -4286,7 +4281,7 @@
       },
       {
         "id": 63,
-        "content": "Về chính trị, nhà nước xã hội chủ nghĩa mang bản chất của giai cấp nào?\nCách hỏi 2: Trong xã hội xã hội chủ nghĩa, lực lượng nào giữ địa vị thống trị về chính trị?",
+        "content": "Về chính trị, nhà nước xã hội chủ nghĩa mang bản chất của giai cấp nào? Cách hỏi 2: Trong xã hội xã hội chủ nghĩa, lực lượng nào giữ địa vị thống trị về chính trị?",
         "options": {
           "A": "Giai cấp tư sản",
           "B": "Địa chủ phong kiến",
@@ -4665,8 +4660,7 @@
           "A": "Không cần sự tham gia của cơ quan nhà nước",
           "B": "Nhân dân trực tiếp thực hiện quyền làm chủ bằng hành động của mình",
           "C": "Do đại diện được bầu ra thực hiện thay",
-          "D": "Chỉ áp dụng ở các đô thị lớn",
-          "E": "Hoạt động của các tập đoàn tài chính"
+          "D": "Chỉ áp dụng ở các đô thị lớn D. Hoạt động của các tập đoàn tài chính"
         },
         "correct_answer": "B"
       },
@@ -4817,7 +4811,7 @@
   },
   {
     "chapter": 5,
-    "chapter_title": "Chương 5: CƠ CẤU XÃ HỘI - GIAI CẤP VÀ LIÊN MINH GIAI CẤP, TẦNG LỚP TRONG THỜI KỲ QUÁ ĐỘ LÊN CHỦ NGHĨA XÃ HỘI (75 câu)",
+    "chapter_title": "CƠ CẤU XÃ HỘI - GIAI CẤP VÀ LIÊN MINH GIAI CẤP, TẦNG LỚP TRONG THỜI KỲ QUÁ ĐỘ LÊN CHỦ NGHĨA XÃ HỘI",
     "questions": [
       {
         "id": 1,
@@ -4835,7 +4829,9 @@
         "content": "Dưới góc độ chính trị – xã hội, Chủ nghĩa xã hội khoa học tập trung nghiên cứu cơ cấu xã hội nào?",
         "options": {
           "A": "Cơ cấu xã hội – dân cư",
-          "B": "Cơ cấu xã hội – nghề nghiệp"
+          "B": "Cơ cấu xã hội – nghề nghiệp",
+          "C": "Cơ cấu xã hội – tôn giáo",
+          "D": "Cơ cấu xã hội – giai cấp"
         },
         "correct_answer": "D"
       },
@@ -4843,12 +4839,10 @@
         "id": 3,
         "content": "Cơ cấu xã hội – giai cấp là gì?",
         "options": {
-          "A": "Cơ cấu xã hội – tôn giáo",
-          "B": "Cơ cấu xã hội – giai cấp",
-          "C": "Hệ thống nghề nghiệp trong xã hội hiện đại thông qua những mối quan hệ về sở hữu tư liệu sản xuất, về tổ chức quản lý quá trình sản xuất và về địa vị chính trị – xã hội",
-          "D": "Hệ thống các giai cấp, tầng lớp xã hội thông qua những mối quan hệ về sở hữu tư liệu sản xuất, tổ chức quản lý quá trình sản xuất và về địa vị chính trị – xã hội",
-          "E": "Hệ thống dân cư theo độ tuổi và giới tính thông qua những mối quan hệ về địa vị chính trị – xã hội",
-          "F": "Hệ thống các nhóm tôn giáo khác nhau trong cơ cấu thành phần kinh tế và cơ cấu ngành kinh tế quốc dân"
+          "A": "Hệ thống nghề nghiệp trong xã hội hiện đại thông qua những mối quan hệ về sở hữu tư liệu sản xuất, về tổ chức quản lý quá trình sản xuất và về địa vị chính trị – xã hội",
+          "B": "Hệ thống các giai cấp, tầng lớp xã hội thông qua những mối quan hệ về sở hữu tư liệu sản xuất, tổ chức quản lý quá trình sản xuất và về địa vị chính trị – xã hội",
+          "C": "Hệ thống dân cư theo độ tuổi và giới tính thông qua những mối quan hệ về địa vị chính trị – xã hội",
+          "D": "Hệ thống các nhóm tôn giáo khác nhau trong cơ cấu thành phần kinh tế và cơ cấu ngành kinh tế quốc dân"
         },
         "correct_answer": "B"
       },
@@ -5648,7 +5642,7 @@
   },
   {
     "chapter": 6,
-    "chapter_title": "Chương 6: VẤN ĐỀ DÂN TỘC VÀ TÔN GIÁO TRONG THỜI KỲ QUÁ ĐỘ LÊN CHỦ NGHĨA XÃ HỘI (135 câu)",
+    "chapter_title": "VẤN ĐỀ DÂN TỘC VÀ TÔN GIÁO TRONG THỜI KỲ QUÁ ĐỘ LÊN CHỦ NGHĨA XÃ HỘI",
     "questions": [
       {
         "id": 1,
@@ -5723,8 +5717,7 @@
           "A": "Việc duy trì bản sắc văn hóa và phong tục truyền thống qua các thế hệ trong cộng đồng",
           "B": "Lãnh thổ, biểu thị vùng đất, vùng trời, vùng biển mà mỗi dân tộc được quyền sở hữu",
           "C": "Việc phát triển quan hệ thương mại tự do và mở rộng hợp tác quốc tế trong mọi lĩnh vực kinh tế",
-          "D": "Việc phát triển nền kinh tế phù hợp với quy luật phát triển trong các hình thái kinh tế",
-          "E": "- xã hội"
+          "D": "Việc phát triển nền kinh tế phù hợp với quy luật phát triển trong các hình thái kinh tế - xã hội"
         },
         "correct_answer": "B"
       },
@@ -6252,7 +6245,7 @@
           "A": "Phân bố đồng đều về số dân, sinh sống tách biệt theo từng vùng cố định, phát triển kinh tế xã hội ở mức tương tự nhau và giữ nguyên bản sắc riêng mà không có sự hòa nhập",
           "B": "Tập trung chủ yếu ở các đô thị lớn, phát triển đồng bộ về kinh tế và văn hóa, không còn khác biệt truyền thống hay phong tục đáng kể giữa các cộng đồng",
           "C": "Phân chia thành các khu vực độc lập về chính trị, tự quyết hoàn toàn về văn hóa và kinh tế, ít có sự liên kết hay đoàn kết trong khuôn khổ quốc gia",
-          "D": "Có sự chênh lệch về số dân giữa các tộc người; cư trú xen kẽ; dân tộc thiểu số tập trung ở địa bàn chiến lược; trình đô ̣ phát triển không đều; truyền thống đoàn kết gắn bó lâu đời; mỗi dân tộc có bản sắc văn hóa riêng góp phần tạo nên sự phong phú của nền văn hóa Việt Nam thống nhất"
+          "D": "Có sự chênh lệch về số dân giữa các tộc người; cư trú xen kẽ; dân tộc thiểu số tập trung ở địa bàn chiến lược; trình độ phát triển không đều; truyền thống đoàn kết gắn bó lâu đời; mỗi dân tộc có bản sắc văn hóa riêng góp phần tạo nên sự phong phú của nền văn hóa Việt Nam thống nhất"
         },
         "correct_answer": "D"
       },
@@ -7142,7 +7135,7 @@
   },
   {
     "chapter": 7,
-    "chapter_title": "Chương 7: VẤN ĐỀ GIA ĐÌNH TRONG THỜI KỲ QUÁ ĐỘ LÊN CHỦ NGHĨA XÃ HỘI",
+    "chapter_title": "VẤN ĐỀ GIA ĐÌNH TRONG THỜI KỲ QUÁ ĐỘ LÊN CHỦ NGHĨA XÃ HỘI",
     "questions": [
       {
         "id": 1,
@@ -7378,7 +7371,7 @@
       },
       {
         "id": 22,
-        "content": "Gia đình là đơn vị duy nhất trong xã hội tham gia vào quá trình nào?\nCách hỏi 2: Đặc thù trong chức năng kinh tế của gia đình so với các đơn vị kinh tế khác?",
+        "content": "Gia đình là đơn vị duy nhất trong xã hội tham gia vào quá trình nào? Cách hỏi 2: Đặc thù trong chức năng kinh tế của gia đình so với các đơn vị kinh tế khác?",
         "options": {
           "A": "Sản xuất tư liệu sản xuất",
           "B": "Sản xuất và tái sản xuất sức lao động",
@@ -7763,7 +7756,7 @@
       },
       {
         "id": 57,
-        "content": "Hạn chế nào có thể xuất hiện khi quy mô gia đình ngày càng thu nhỏ?\nCách hỏi 2: Một biểu hiện phản chức năng của sự biến đổi gia đình hiện nay là gì?",
+        "content": "Hạn chế nào có thể xuất hiện khi quy mô gia đình ngày càng thu nhỏ? Cách hỏi 2: Một biểu hiện phản chức năng của sự biến đổi gia đình hiện nay là gì?",
         "options": {
           "A": "Làm gia tăng mâu thuẫn chính trị trong cộng đồng",
           "B": "Làm suy yếu toàn bộ nền kinh tế quốc gia",
